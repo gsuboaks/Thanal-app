@@ -1156,7 +1156,7 @@
 // CONFIGURATION
 // =====================================================
 const SHEET_ID = '1B3c_ZzfWTUD_sbfkboXcx9YphuyPKZdTPjNt-FP30wk';
-let APPS_SCRIPT_URL = localStorage.getItem('thanal_script_url') || '';
+let APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbydYuCQRvlPMbNYiu0djtqO1WccqSbVD7g_Jgdp-A3ggYq9mmRlwuxa2e64QJ7UrpJv/exec';
 let ADMIN_USER = localStorage.getItem('thanal_admin_user') || 'admin';
 let ADMIN_PASS = localStorage.getItem('thanal_admin_pass') || 'Thanal@Admin123';
 
@@ -2646,7 +2646,7 @@ async function markResetResolved(idx) {
 }
 
 function saveConfig() {
-    APPS_SCRIPT_URL = document.getElementById('appsScriptUrl').value.trim();
+    APPS_SCRIPT_URL = document.getElementById('appsScriptUrl').value.trim() || APPS_SCRIPT_URL;
     ADMIN_USER = document.getElementById('configAdminUser').value.trim() || 'admin';
     ADMIN_PASS = document.getElementById('configAdminPass').value.trim() || 'Thanal@Admin123';
     localStorage.setItem('thanal_script_url', APPS_SCRIPT_URL);
